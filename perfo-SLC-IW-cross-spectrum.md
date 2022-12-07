@@ -4,3 +4,4 @@ processing one SAFE IW SLC (with 3 subswaths, intra+inter)
 |-----------:|--------------:|---------------:|------:|-----:|--------:|--------------:|
 |5 dec 2022 |release 5dec| 208Mo |21.5 Go | 49 min | grougrou1| S1A_IW_SLC__1SDV_20210413T043041_20210413T043109_037427_04695F_FE5C.SAFE_L1B_xspec_IFR_0.2.nc|
 |6 dec 2022|release 5dec| 208Mo |11.9 Go | 522 min | datarmor ice1t | S1A_IW_SLC__1SDV_20210413T043041_20210413T043109_037427_04695F_FE5C.SAFE_L1B_xspec_IFR_0.2.nc|
+|7 dec 2022|release 6dec| 650Mo |25.4 Go | 145 min | grougrou1 | S1A_IW_SLC__1SDV_20210413T043041_20210413T043109_037427_04695F_FE5C.SAFE_L1B_xspec_IFR_0.3.nc|
