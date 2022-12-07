@@ -1,4 +1,5 @@
 processing one SAFE IW SLC (with 3 subswaths, intra+inter)
+script : `xsarsea/src/scripts/L1B_xspectra_IW_SLC_IFR.py`
 
 |   date     |version xsarsea| output nc size | RAM   | time | machine | SAFE          |
 |-----------:|--------------:|---------------:|------:|-----:|--------:|--------------:|
